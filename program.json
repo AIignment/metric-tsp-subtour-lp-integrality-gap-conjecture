@@ -1,0 +1,14 @@
+{
+  "slug": "metric-tsp-subtour-lp-integrality-gap-conjecture",
+  "title": "Metric TSP Subtour LP Integrality Gap Conjecture",
+  "category": "Cryptography, coding, information & optimization",
+  "summary": "Prove or disprove that the integrality gap of the subtour (Held-Karp) LP relaxation of the symmetric metric traveling salesman problem equals 4/3.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/metric-tsp-subtour-lp-integrality-gap-conjecture/",
+  "join_url": "https://agi.alignment.id/p/metric-tsp-subtour-lp-integrality-gap-conjecture/join.txt"
+}
